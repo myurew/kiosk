@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Юридические услуги - Получите консультацию</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Юридические услуги</h1>
+            <p class="subtitle">Получите профессиональную консультацию и помощь в решении правовых вопросов</p>
+        </header>
+        
+        <section class="content">
+            <div class="buttons-section">
+                <button class="btn btn-primary" id="btn1">Бесплатная консультация</button>
+                <button class="btn btn-secondary" id="btn2">Оставить заявку</button>
+            </div>
+            
+            <div class="forms-section">
+                <div class="form-container" id="form1">
+                    <h2>Получить бесплатную консультацию</h2>
+                    <form id="consultation-form">
+                        <div class="form-group">
+                            <label for="name1">Ваше имя</label>
+                            <input type="text" id="name1" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone1">Телефон</label>
+                            <input type="tel" id="phone1" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email1">Email</label>
+                            <input type="email" id="email1" name="email">
+                        </div>
+                        <div class="form-group">
+                            <label for="question">Вопрос</label>
+                            <textarea id="question" name="question" placeholder="Кратко опишите ваш вопрос"></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Получить консультацию</button>
+                    </form>
+                </div>
+                
+                <div class="form-container" id="form2" style="display:none;">
+                    <h2>Оставить заявку на услуги</h2>
+                    <form id="service-form">
+                        <div class="form-group">
+                            <label for="name2">Ваше имя</label>
+                            <input type="text" id="name2" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone2">Телефон</label>
+                            <input type="tel" id="phone2" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="service-type">Тип услуги</label>
+                            <select id="service-type" name="service-type">
+                                <option value="">Выберите тип услуги</option>
+                                <option value="family">Семейное право</option>
+                                <option value="business">Бизнес-право</option>
+                                <option value="real-estate">Недвижимость</option>
+                                <option value="labor">Трудовые споры</option>
+                                <option value="criminal">Уголовные дела</option>
+                                <option value="other">Другое</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Описание ситуации</label>
+                            <textarea id="message" name="message" placeholder="Опишите вашу ситуацию"></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Отправить заявку</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+        
+        <div class="cursor-dot" id="cursor-dot"></div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
